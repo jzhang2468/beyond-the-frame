@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111b16">
+  <meta name="artwork-chat-endpoint" content="">
+  <title>Water Lilies · Beyond the Frame</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to artwork</a>
+  <header class="topbar">
+    <a class="wordmark" href="#arrival" aria-label="Beyond the Frame, gallery arrival"><span class="brand-mark" aria-hidden="true"></span>Beyond the Frame</a>
+    <span class="museum">Cleveland Museum of Art <span aria-hidden="true">/</span> Gallery 222</span>
+    <button class="text-button" type="button" id="open-sources" hidden>Sources <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main id="main">
+    <section class="arrival" id="arrival" aria-labelledby="arrival-title">
+      <div class="arrival-art" role="img" aria-label="Monet’s expansive purple and green water-lily pond"></div>
+      <div class="arrival-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Route preview complete</p>
+        <h1 id="arrival-title">You’re in<br>Gallery 222.</h1>
+        <p class="arrival-title">Water Lilies <em>(Agapanthus)</em></p>
+        <p class="muted">Claude Monet, c. 1915–26</p>
+        <a class="button button-primary" href="#artwork" id="explore-artwork">Explore artwork <span aria-hidden="true">↗</span></a>
+      </div>
+      <cite>Water Lilies (Agapanthus) · Cleveland Museum of Art, 1960.81</cite>
+    </section>
+
+    <section class="viewer" id="artwork" aria-labelledby="artwork-title" hidden>
+      <div class="viewer-heading">
+        <div>
+          <a class="back-link" href="#arrival">← Gallery 222</a>
+          <h1 id="artwork-title" tabindex="-1">Water Lilies <em>(Agapanthus)</em></h1>
+          <p class="muted caption">Claude Monet <span aria-hidden="true">·</span> c. 1915–26 <span aria-hidden="true">·</span> Oil on canvas</p>
+        </div>
+        <div class="viewer-actions">
+          <button type="button" class="button button-secondary immersive-launch" data-immersive aria-pressed="false"><span aria-hidden="true">⤢</span> <span data-immersive-label>Immersive view</span></button>
+        </div>
+      </div>
+
+      <div class="workbench">
+        <div class="art-column">
+          <figure class="stage" id="stage" aria-label="Artwork viewer">
+            <span class="art-type">Painting</span>
+            <div class="canvas-stack" id="canvas-stack">
+              <img id="painting" src="assets/monet.jpg" alt="Monet’s Water Lilies (Agapanthus). Pale clusters sit on blue-violet water above a dense band of green brushwork." width="3400" height="1581">
+              <button class="hotspot" data-topic="brushwork" type="button" style="--pin-x:61%;--pin-y:26%" aria-label="Explore brushwork" aria-pressed="false"><span>01</span></button>
+              <button class="hotspot" data-topic="color" type="button" style="--pin-x:56%;--pin-y:65%" aria-label="Explore color and depth" aria-pressed="false"><span>02</span></button>
+              <button class="hotspot" data-topic="xray" type="button" style="--pin-x:18%;--pin-y:77%" aria-label="Explore the hidden agapanthus" aria-pressed="false"><span>03</span></button>
+              <button class="hotspot" data-topic="composition" type="button" style="--pin-x:84%;--pin-y:55%" aria-label="Explore composition" aria-pressed="false"><span>04</span></button>
+            </div>
+            <div class="compare" id="compare" hidden>
+              <figure class="comparison-image surface-detail">
+                <div><img src="assets/monet.jpg" alt="The lower-left area of the painting today, with green strokes and pale floating lilies" width="3400" height="1581"></div>
+                <figcaption>Painted surface</figcaption>
+              </figure>
+              <figure class="comparison-image">
+                <div><img src="assets/xray.jpg" alt="X-radiograph detail of the lower-left area revealing sweeping leaves under the paint" width="750" height="562"></div>
+                <figcaption>X-radiograph detail</figcaption>
+              </figure>
+            </div>
+            <div class="stage-toolbar">
+              <span class="stage-label" id="stage-label">Full canvas</span>
+              <button type="button" id="reset" class="icon-button" aria-label="Reset to full canvas" title="Reset to full canvas">↶</button>
+              <button type="button" class="icon-button" data-immersive aria-pressed="false" aria-label="Toggle immersive view" title="Toggle immersive view">⤢</button>
+            </div>
+          </figure>
+          <div class="art-caption"><span>Left panel of the <i>Agapanthus</i> triptych</span><a href="https://www.clevelandart.org/art/1960.81" target="_blank" rel="noopener">CMA 1960.81 ↗</a></div>
+        </div>
+
+        <aside class="reading-panel" aria-labelledby="reading-title">
+          <div class="reading-inner">
+            <p class="eyebrow reading-label" id="reading-label">Guided looking</p>
+            <h2 id="reading-title">Look into<br class="initial-break"> the pond</h2>
+            <p class="reading-lead" id="reading-lead">Follow a detail on the canvas to see how Monet built the water, suggested depth, and painted over an entire plant.</p>
+            <div class="reading-credit" id="reading-credit" hidden></div>
+            <button class="button button-secondary" id="compare-toggle" type="button" aria-pressed="false" hidden>Compare surface and X-ray <span aria-hidden="true">↗</span></button>
+          </div>
+          <nav class="topics" aria-label="Explore the four readings">
+            <button data-topic="brushwork" type="button" aria-pressed="false"><span class="topic-num">01</span>Brushwork<span class="topic-arrow" aria-hidden="true">↗</span></button>
+            <button data-topic="color" type="button" aria-pressed="false"><span class="topic-num">02</span>Color &amp; depth<span class="topic-arrow" aria-hidden="true">↗</span></button>
+            <button data-topic="xray" type="button" aria-pressed="false"><span class="topic-num">03</span>Hidden agapanthus<span class="topic-arrow" aria-hidden="true">↗</span></button>
+            <button data-topic="composition" type="button" aria-pressed="false"><span class="topic-num">04</span>Composition<span class="topic-arrow" aria-hidden="true">↗</span></button>
+          </nav>
+          <div class="ask-card">
+            <div><strong>What do you notice?</strong><p>Follow a detail or ask your own question.</p></div>
+            <button type="button" class="button button-primary" id="open-chat">Ask the guide <span aria-hidden="true">↗</span></button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="guide" id="guide" aria-labelledby="guide-title">
+    <header class="dialog-header">
+      <img src="assets/monet.jpg" alt="" width="54" height="54">
+      <div><p class="eyebrow">Water Lilies</p><h2 id="guide-title">Ask the guide</h2></div>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="Close guide">×</button></form>
+    </header>
+    <div class="guide-main">
+      <p class="guide-intro">Ask about this painting. Answers include links to the museum and exhibition catalogue sources.</p>
+      <div class="device-option">
+        <button class="text-button device-enable" id="enable-device-model" type="button" aria-pressed="false">Load on-device AI <span aria-hidden="true">↗</span></button>
+        <span>First model download about 0.5 GB.</span>
+        <a class="text-button device-preview" id="device-preview" href="http://127.0.0.1:3428/#monet-immersive" target="_top" hidden>Use AI in the local browser preview ↗</a>
+      </div>
+      <div class="history" id="history" role="log" aria-label="Chat messages" aria-live="polite"></div>
+      <div class="suggestions" id="suggestions" aria-label="Suggested questions">
+        <button type="button">How did Monet paint the lilies?</button>
+        <button type="button">What did the X-ray reveal?</button>
+        <button type="button">Why is there no shoreline?</button>
+      </div>
+      <p class="guide-status" id="guide-status" role="status" hidden></p>
+    </div>
+    <form class="composer" id="chat-form">
+      <label class="sr-only" for="question">Ask about this painting</label>
+      <textarea id="question" name="question" rows="2" maxlength="800" required placeholder="Ask about a detail you noticed…"></textarea>
+      <button class="button button-primary" type="submit" aria-label="Send question"><span aria-hidden="true">↑</span></button>
+    </form>
+  </dialog>
+
+  <dialog class="source-sheet" id="source-sheet" aria-labelledby="sources-title">
+    <header class="dialog-header">
+      <div><p class="eyebrow">Water Lilies</p><h2 id="sources-title">Sources</h2></div>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="Close sources">×</button></form>
+    </header>
+    <ul id="source-list"></ul>
+  </dialog>
+</body>
+</html>
