@@ -1,6 +1,6 @@
 # LLM dialogue tests · Monet's Water Lilies
 
-This test pack accompanies the **Ask the guide** interaction in the [Cleveland presentation](https://jzhang2468.github.io/beyond-the-frame/#monet-immersive). The prototype screens show example questions and answers. In the presentation, choose **Ask the guide**, then **Open interactive guide** to try your own questions. The guide uses museum and conservation source notes. When a model is available, it selects from those notes, and the interface shows the supporting citations.
+This test pack accompanies the [Monet artwork guide](https://jzhang2468.github.io/beyond-the-frame/#monet-guide) in the Cleveland presentation. The prototype screens show example questions and answers. Choose **Ask your own question** to try the free-input guide. The guide uses museum and conservation source notes. When a model is available, it selects from those notes, and the interface shows the supporting citations.
 
 [Download the standalone LLM dialogue test package](https://github.com/jzhang2468/beyond-the-frame/releases/download/project-archive/Beyond-the-Frame-LLM-Dialogue-Test-Package.zip).
 
