@@ -1,0 +1,54 @@
+<dialog id="artwork-scanner" class="artwork-scanner" aria-labelledby="scanner-title" aria-describedby="scanner-scope">
+  <div class="scanner-shell">
+    <header class="scanner-header">
+      <div>
+        <p class="scanner-museum">Cleveland Museum of Art</p>
+        <h2 id="scanner-title">Scan a painting</h2>
+      </div>
+      <button id="scanner-close" class="scanner-close" type="button" autofocus>Close</button>
+    </header>
+
+    <div class="scanner-layout">
+      <div class="scanner-media">
+        <img id="scanner-preview" alt="" hidden>
+        <video id="scanner-video" aria-label="Live camera preview" autoplay muted playsinline hidden></video>
+        <div id="scanner-reticle" class="scanner-reticle" aria-hidden="true" hidden></div>
+        <span id="scanner-image-label" class="scanner-image-label" hidden></span>
+      </div>
+
+      <div class="scanner-content">
+        <p id="scanner-scope" class="scanner-scope"></p>
+        <div id="scanner-inputs">
+          <p class="scanner-guide">Fit one painting in the frame with its edges visible.</p>
+          <div class="scanner-actions">
+            <button id="scanner-start" class="scanner-primary" type="button">Start camera</button>
+            <button id="scanner-capture" class="scanner-primary" type="button" hidden>Capture &amp; identify</button>
+            <button id="scanner-stop" type="button" hidden>Stop camera</button>
+            <button id="scanner-upload" type="button">Upload a photo</button>
+            <button id="scanner-sample" class="scanner-sample" type="button">Try the sample image</button>
+            <input id="scanner-file" type="file" accept="image/*" aria-label="Upload a painting photo" hidden>
+          </div>
+        </div>
+        <p id="scanner-status" class="scanner-status" role="status" aria-atomic="true"></p>
+        <section id="scanner-result" class="scanner-result" aria-labelledby="scanner-result-title" hidden>
+          <h3 id="scanner-result-title" tabindex="-1"></h3>
+          <p id="scanner-artist" class="scanner-artist"></p>
+          <dl>
+            <div><dt>Date</dt><dd id="scanner-date"></dd></div>
+            <div><dt>Medium</dt><dd id="scanner-medium"></dd></div>
+            <div><dt>Gallery</dt><dd id="scanner-gallery"></dd></div>
+            <div><dt>Accession</dt><dd id="scanner-accession"></dd></div>
+          </dl>
+          <a id="scanner-record" class="scanner-record" target="_blank" rel="noopener noreferrer">View museum record <span aria-hidden="true">↗</span></a>
+          <button id="scanner-reset" class="scanner-reset" type="button">Scan another painting</button>
+          <p id="scanner-description" class="scanner-description"></p>
+        </section>
+      </div>
+    </div>
+
+    <details id="scanner-supported" class="scanner-supported">
+      <summary>Supported paintings</summary>
+      <ul id="scanner-artworks"></ul>
+    </details>
+  </div>
+</dialog>

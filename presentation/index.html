@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f1e8">
+<meta name="description" content="An interactive five-minute capstone presentation about looking closer at art.">
+<title>Beyond the Frame — Jennifer Zhang</title>
+<link rel="preload" href="./assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./showcase.css">
+<link rel="stylesheet" href="./premiere.css">
+<link rel="stylesheet" href="./film.css">
+<script src="./story.js" defer></script>
+<script src="./showcase.js" defer></script>
+<script src="./film.js" defer></script>
+</head>
+<body>
+<div class="presentation" id="presentation">
+  <header class="masthead">
+    <button class="wordmark" type="button" data-jump="0" aria-label="Beyond the Frame, return to beginning"><span class="brand-mark" aria-hidden="true"></span><span>Beyond the Frame</span></button>
+    <div class="masthead-end">
+      <p class="signature">Jennifer Zhang <span>·</span> Capstone</p>
+      <button class="utility" type="button" id="notes-toggle" aria-expanded="false" aria-controls="notes-panel"><span class="icon icon-notes" aria-hidden="true"></span><span>Speaker notes</span></button>
+      <button class="utility icon-button" type="button" id="fullscreen" aria-label="Enter full screen" title="Full screen (F)"><span class="icon icon-full" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage" aria-label="Presentation">
+    <div class="transition-light" aria-hidden="true"></div>
+
+    <section class="scene opening is-active" id="glance" data-scene aria-labelledby="glance-heading">
+      <div class="scene-inner opening-inner">
+        <div class="intro-copy orbit-copy">
+          <div class="opening-frame" aria-hidden="true"></div>
+          <p class="kicker enter" style="--i:0">A museum experience by Jennifer Zhang</p>
+          <h1 id="glance-heading" class="hero-title"><span class="line"><span class="enter" style="--i:1">Beyond</span></span><span class="line"><em class="enter" style="--i:2">the Frame.</em></span></h1>
+          <p class="hero-question enter" style="--i:3">We see the art. What stays with us?</p>
+          <div class="start-actions enter" style="--i:4">
+            <button type="button" class="primary" data-jump="1">Begin presentation</button>
+            <span class="duration">5 minutes</span>
+          </div>
+        </div>
+        <div class="opening-visual orbit-visual" aria-hidden="true">
+          <div class="orbit-track"></div>
+          <div class="orbit-tile orbit-visit"><img src="./assets/field-glance.webp" alt="" width="1200" height="1600" fetchpriority="high"></div>
+          <div class="orbit-tile orbit-gallery"><img src="./assets/field-label.webp" alt="" width="1050" height="1400"></div>
+          <div class="orbit-tile orbit-painting"><img src="./assets/starry-night.webp" alt=""></div>
+          <div class="orbit-tile orbit-people"><img src="./assets/field-together.webp" alt="" width="1050" height="1400"></div>
+          <div class="orbit-tile orbit-screen orbit-plan"><img src="./assets/plan.webp" alt="" width="393" height="852"></div>
+          <div class="orbit-tile orbit-screen orbit-scan"><img src="./assets/detail.webp" alt="" width="446" height="918"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene field" id="label" data-scene aria-labelledby="field-heading" hidden inert>
+      <div class="scene-inner split field-inner">
+        <div class="copy">
+          <p class="kicker enter" style="--i:0">Field notes / Art Institute of Chicago</p>
+          <h2 id="field-heading" class="display enter" style="--i:1">A brief look.<br><em>Then move on.</em></h2>
+          <p class="body-copy enter" style="--i:2">In my visit, people often moved on after a quick glance. The story on the wall could go unread.</p>
+          <div class="pills enter" style="--i:3" data-steps="field" aria-label="Explore observations">
+            <button type="button" data-step="0" aria-pressed="true">The wall label</button>
+            <button type="button" data-step="1" aria-pressed="false">Different visitors</button>
+          </div>
+          <p class="micro enter" style="--i:4" id="field-caption">The information was there. Many people I observed walked past it.</p>
+        </div>
+        <figure class="field-visual">
+          <div class="field-card card-back"><img src="./assets/field-together.webp" width="1050" height="1400" alt=""></div>
+          <div class="field-card card-front">
+            <img id="field-photo" src="./assets/field-label.webp" width="1050" height="1400" alt="Gallery visitor standing near artworks and their labels.">
+            <span class="light-pass" aria-hidden="true"></span>
+          </div>
+          <figcaption class="visual-credit">Personal visit photographs · Art Institute of Chicago</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene approach" id="approach" data-scene aria-labelledby="approach-heading" hidden inert>
+      <div class="art-backdrop" aria-hidden="true"></div>
+      <div class="scene-inner approach-inner">
+        <p class="kicker enter" style="--i:0">The design question</p>
+        <h2 id="approach-heading" class="display enter" style="--i:1">What happens between <em>seeing</em><br class="wide-break"> an artwork and <em>connecting</em> with it?</h2>
+        <ol class="approach-path">
+          <li class="glass enter" style="--i:2"><span>Start with curiosity</span><small>A route that fits your interests.</small></li>
+          <li class="glass enter" style="--i:3"><span>Find a detail</span><small>One thing to look for in the artwork.</small></li>
+          <li class="glass enter" style="--i:4"><span>Look again</span><small>Return your attention to the original.</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="scene plan" id="plan" data-scene aria-labelledby="plan-heading" hidden inert>
+      <div class="scene-inner split device-scene">
+        <div class="copy">
+          <p class="kicker enter" style="--i:0">MoMA / Concept prototype</p>
+          <h2 id="plan-heading" class="display enter" style="--i:1">Make the visit <em>yours.</em></h2>
+          <p class="body-copy enter" style="--i:2">Twenty minutes. Paintings from 1880 to 1900. A route that begins at The Starry Night.</p>
+          <div class="pills enter" style="--i:3" data-steps="plan" aria-label="Visit planning steps">
+            <button type="button" data-step="0" aria-pressed="true">Set a purpose</button>
+            <button type="button" data-step="1" aria-pressed="false">Preview route</button>
+            <button type="button" data-step="2" aria-pressed="false">Find the gallery</button>
+          </div>
+        </div>
+        <div class="device-stage plan-stage" id="plan-rig">
+          <div class="orb" aria-hidden="true"></div>
+          <div class="stage-orbit" aria-hidden="true"></div>
+          <div class="device-shadow" aria-hidden="true"></div>
+          <div class="device-stack" data-device="plan">
+            <img src="./assets/plan.webp" alt="Figma prototype screen for selecting visit interests" class="device-screen is-current" width="393" height="852">
+            <img src="./assets/route.webp" alt="Figma route preview for the MoMA visit" class="device-screen" width="393" height="852" aria-hidden="true">
+            <img src="./assets/navigation.webp" alt="Figma prototype of directions to the gallery" class="device-screen" width="393" height="852" aria-hidden="true">
+          </div>
+          <div class="floating-label glass"><span class="label-bead" aria-hidden="true"></span><div><small>MoMA / VISIT PLANNER</small><strong id="plan-label">20 minutes, your own route</strong></div></div>
+          <div class="stage-progress" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene look" id="look" data-scene aria-labelledby="look-heading" hidden inert>
+      <div class="scene-inner split device-scene">
+        <div class="copy">
+          <p class="kicker enter" style="--i:0">MoMA / Concept prototype</p>
+          <h2 id="look-heading" class="display enter" style="--i:1">Look back at <em>the original.</em></h2>
+          <p class="body-copy enter" style="--i:2">Scan The Starry Night. Follow one brushstroke. Then lower the phone and find it in the painting.</p>
+          <div class="pills enter" style="--i:3" data-steps="look" aria-label="Painting discovery steps">
+            <button type="button" data-step="0" aria-pressed="true">Scan</button>
+            <button type="button" data-step="1" aria-pressed="false">Find a detail</button>
+            <button type="button" data-step="2" aria-pressed="false">Look back</button>
+          </div>
+        </div>
+        <div class="device-stage scan-stage" id="look-rig" data-mode="0">
+          <div class="scanned-art">
+            <img src="./assets/starry-night.webp" alt="Brushwork detail from Vincent van Gogh’s The Starry Night.">
+            <span class="dither" aria-hidden="true"></span><span class="scan-edge" aria-hidden="true"></span>
+            <span class="frame-corners" aria-hidden="true"></span><span class="detail-target" aria-hidden="true"></span>
+          </div>
+          <div class="device-stack" data-device="look">
+            <img src="./assets/scan.webp" alt="Figma scanner screen with The Starry Night inside the camera frame" class="device-screen is-current" width="393" height="852">
+            <img src="./assets/detail.webp" alt="Figma prototype showing an AR looking prompt" class="device-screen" width="393" height="852" aria-hidden="true">
+            <img src="./assets/look-back.webp" alt="Figma screen inviting the visitor to look back at the artwork" class="device-screen" width="393" height="852" aria-hidden="true">
+          </div>
+          <div class="floating-label glass"><span class="label-bead" aria-hidden="true"></span><div><small>THE STARRY NIGHT</small><strong id="look-label">Frame the painting</strong></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene social" id="return" data-scene aria-labelledby="social-heading" hidden inert>
+      <div class="scene-inner split device-scene">
+        <div class="copy">
+          <p class="kicker enter" style="--i:0">The Met / Friends Community prototype</p>
+          <h2 id="social-heading" class="display enter" style="--i:1">Give a friend a reason <em>to return.</em></h2>
+          <p class="body-copy enter" style="--i:2">Maya spotted an overturned jug in a tiny carved rosary bead. Her note gives another visitor a detail to find.</p>
+          <div class="pills enter" style="--i:3" data-steps="social" aria-label="Social storyboard steps">
+            <button type="button" data-step="0" aria-pressed="true">Get a clue</button>
+            <button type="button" data-step="1" aria-pressed="false">Look together</button>
+            <button type="button" data-step="2" aria-pressed="false">Share a note</button>
+          </div>
+        </div>
+        <div class="device-stage social-stage" id="social-rig" data-mode="0">
+          <div class="social-halo" aria-hidden="true"></div>
+          <div class="device-stack" data-device="social">
+            <img src="./assets/social-recommend.webp" alt="Figma prototype of Maya’s recommendation for the rosary bead" class="device-screen is-current" width="393" height="852">
+            <img src="./assets/social-look.webp" alt="Figma prototype pointing out the jug inside the rosary bead" class="device-screen" width="393" height="852" aria-hidden="true">
+            <img src="./assets/social-share.webp" alt="Figma prototype showing the published observation in the Friends Community" class="device-screen" width="393" height="852" aria-hidden="true">
+          </div>
+          <div class="quote-float glass"><span>Maya’s clue</span><p>Look for the overturned jug.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene test" id="test" data-scene aria-labelledby="test-heading" hidden inert>
+      <div class="scene-inner split test-inner">
+        <div class="copy">
+          <p class="kicker enter" style="--i:0">Tested / Painting recognition</p>
+          <h2 id="test-heading" class="display enter" style="--i:1">The scanner <em>is live.</em></h2>
+          <p class="body-copy enter" style="--i:2">An iPhone camera identified Van Gogh’s <cite>The Olive Trees</cite> on MoMA’s website and returned the collection record.</p>
+          <p class="scope-note enter" style="--i:3">Scope of the test: 2D artwork identification.</p>
+        </div>
+        <figure class="test-visual">
+          <div class="proof-frame proof-left"><img src="./assets/test-camera.webp" alt="Real prototype test: camera aimed at The Olive Trees on the MoMA website."></div>
+          <div class="proof-frame proof-right"><img src="./assets/test-result.webp" alt="Real prototype test: result screen identifies The Olive Trees."></div>
+          <div class="proof-glow" aria-hidden="true"></div>
+          <figcaption class="visual-credit">Camera input and scanner result · iPhone test</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene launch" id="launch" data-scene aria-labelledby="launch-heading" hidden inert>
+      <div class="launch-art" aria-hidden="true"></div>
+      <div class="scene-inner launch-inner">
+        <div class="launch-copy">
+          <p class="kicker enter" style="--i:0">App launch mockup / Figma prototype</p>
+          <h2 id="launch-heading" class="launch-title"><span class="line"><span class="enter" style="--i:1">Beyond</span></span><span class="line"><em class="enter" style="--i:2">the Frame.</em></span></h2>
+          <p class="launch-subtitle enter" style="--i:3">A closer look at art.</p>
+          <div class="launch-actions enter" style="--i:4">
+            <button class="primary" type="button" id="film-open" aria-haspopup="dialog"><span class="icon icon-play" aria-hidden="true"></span>Play the 20-second film</button>
+            <div class="launch-links">
+              <a class="text-action" href="https://beyond-the-frame-scanner.jejejenjenjen.chatgpt.site/go.html" target="_blank" rel="noopener">Try the live scanner</a>
+              <button class="text-action" type="button" data-jump="0">Replay presentation</button>
+            </div>
+          </div>
+        </div>
+        <figure class="launch-visual" aria-label="Three original phone screens from the Beyond the Frame Figma prototype">
+          <div class="launch-light"></div><div class="launch-plane"></div>
+          <div class="launch-device launch-left"><img src="./assets/discover.webp" alt="Discover screen from the Beyond the Frame prototype."></div>
+          <div class="launch-device launch-right"><img src="./assets/social-recommend.webp" alt="Friends Community screen from the prototype."></div>
+          <div class="launch-device launch-main"><img src="./assets/detail.webp" alt="AR looking prompt for The Starry Night from the prototype."><span class="device-sheen" aria-hidden="true"></span></div>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="deck-controls" aria-label="Presentation controls">
+    <nav class="timeline" id="timeline" aria-label="Presentation chapters"></nav>
+    <div class="control-row">
+      <div class="run-controls"><button class="utility playback" id="play" type="button"><span class="icon icon-play" aria-hidden="true"></span><span id="play-label">Play 5:00</span></button><span class="clock" id="clock" aria-label="Presentation time">00:00 / 05:00</span></div>
+      <div class="step-controls"><span class="current-scene" id="current-scene" role="status">Opening</span><button class="utility icon-button" type="button" id="previous" aria-label="Previous scene" title="Previous scene (←)"><span class="icon caret caret-left" aria-hidden="true"></span></button><button class="utility icon-button next" type="button" id="next" aria-label="Next scene" title="Next scene (→)"><span class="icon caret" aria-hidden="true"></span></button></div>
+    </div>
+  </footer>
+</div>
+
+<aside class="notes-panel glass" id="notes-panel" aria-label="Speaker notes" hidden>
+  <div class="notes-head"><p>Speaker notes</p><button class="utility icon-button" id="notes-close" type="button" aria-label="Close speaker notes"><span aria-hidden="true">×</span></button></div>
+  <p class="notes-time" id="notes-time"></p>
+  <h2 id="notes-title"></h2>
+  <p class="notes-body" id="notes-copy"></p>
+  <div class="notes-sources"><a id="notes-source" href="https://docs.google.com/presentation/d/10vaH1tfpXsz5eLjNwpCzO1-jsTvoC49axEvwq483oq8/edit" target="_blank" rel="noopener">View source slide</a><a href="https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv/Beyond-the-Frame" target="_blank" rel="noopener">Open Figma</a></div>
+  <p class="notes-shortcuts"><kbd>←</kbd> <kbd>→</kbd> chapters <kbd>N</kbd> notes <kbd>F</kbd> full screen</p>
+</aside>
+<noscript><p class="noscript">Enable JavaScript to use the presentation controls.</p></noscript>
+</body>
+</html>

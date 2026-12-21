@@ -1,0 +1,1961 @@
+[
+  {
+    "id": "176:642",
+    "name": "Explore · Enter the painting",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:661",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:892",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:664",
+        "label": "Artwork",
+        "path": [
+          "Artwork"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:491",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:677",
+        "label": "Explore brushwork",
+        "path": [
+          "Gallery · perspective scene",
+          "Explore brushwork"
+        ],
+        "region": [
+          217,
+          246,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:680",
+        "label": "Explore color",
+        "path": [
+          "Gallery · perspective scene",
+          "Explore color"
+        ],
+        "region": [
+          241,
+          316,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:683",
+        "label": "Explore xray",
+        "path": [
+          "Gallery · perspective scene",
+          "Explore xray"
+        ],
+        "region": [
+          91,
+          329,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:689",
+        "label": "Brushwork",
+        "path": [
+          "Explore the artwork lenses",
+          "Brushwork"
+        ],
+        "region": [
+          18,
+          662,
+          82,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:691",
+        "label": "Color & depth",
+        "path": [
+          "Explore the artwork lenses",
+          "Color & depth"
+        ],
+        "region": [
+          106,
+          662,
+          101,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:693",
+        "label": "X-ray",
+        "path": [
+          "Explore the artwork lenses",
+          "X-ray"
+        ],
+        "region": [
+          213,
+          662,
+          66,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:695",
+        "label": "Composition",
+        "path": [
+          "Explore the artwork lenses",
+          "Composition"
+        ],
+        "region": [
+          285,
+          662,
+          88,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:650",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:698",
+        "label": "Open source notes",
+        "path": [
+          "Open source notes"
+        ],
+        "region": [
+          22,
+          710,
+          345,
+          37
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:699",
+        "label": "Ask about the painting",
+        "path": [
+          "Ask about the painting"
+        ],
+        "region": [
+          24,
+          763,
+          345,
+          54
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:652",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:644",
+    "name": "Explore · Brushwork",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:707",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:710",
+        "label": "Artwork",
+        "path": [
+          "Artwork"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:491",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:722",
+        "label": "Color & depth",
+        "path": [
+          "Explore the artwork lenses",
+          "Color & depth"
+        ],
+        "region": [
+          106,
+          486,
+          101,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:724",
+        "label": "X-ray",
+        "path": [
+          "Explore the artwork lenses",
+          "X-ray"
+        ],
+        "region": [
+          213,
+          486,
+          66,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:726",
+        "label": "Composition",
+        "path": [
+          "Explore the artwork lenses",
+          "Composition"
+        ],
+        "region": [
+          285,
+          486,
+          88,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:650",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:732",
+        "label": "Ask about the painting",
+        "path": [
+          "Ask about the painting"
+        ],
+        "region": [
+          24,
+          763,
+          345,
+          54
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:652",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:730",
+        "label": "Source / Henry S. Francis · pp. 196, 198",
+        "path": [
+          "Pillar · expert reading sleeve",
+          "Expert reading · Brushwork",
+          "Source / Henry S. Francis · pp. 196, 198"
+        ],
+        "region": [
+          39,
+          695,
+          315,
+          32
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1960-10_47_8/page/196/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:646",
+    "name": "Explore · Color and depth",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:740",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:743",
+        "label": "Artwork",
+        "path": [
+          "Artwork"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:491",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:753",
+        "label": "Brushwork",
+        "path": [
+          "Explore the artwork lenses",
+          "Brushwork"
+        ],
+        "region": [
+          18,
+          486,
+          82,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:757",
+        "label": "X-ray",
+        "path": [
+          "Explore the artwork lenses",
+          "X-ray"
+        ],
+        "region": [
+          213,
+          486,
+          66,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:759",
+        "label": "Composition",
+        "path": [
+          "Explore the artwork lenses",
+          "Composition"
+        ],
+        "region": [
+          285,
+          486,
+          88,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:650",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:765",
+        "label": "Ask about the painting",
+        "path": [
+          "Ask about the painting"
+        ],
+        "region": [
+          24,
+          763,
+          345,
+          54
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:652",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:763",
+        "label": "Source / Henry S. Francis · pp. 196, 198",
+        "path": [
+          "Pillar · expert reading sleeve",
+          "Expert reading · Color & depth",
+          "Source / Henry S. Francis · pp. 196, 198"
+        ],
+        "region": [
+          39,
+          695,
+          315,
+          32
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1960-10_47_8/page/196/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:648",
+    "name": "Explore · X-ray",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:773",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:776",
+        "label": "Artwork",
+        "path": [
+          "Artwork"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:491",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:788",
+        "label": "Brushwork",
+        "path": [
+          "Explore the artwork lenses",
+          "Brushwork"
+        ],
+        "region": [
+          18,
+          486,
+          82,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:790",
+        "label": "Color & depth",
+        "path": [
+          "Explore the artwork lenses",
+          "Color & depth"
+        ],
+        "region": [
+          106,
+          486,
+          101,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:794",
+        "label": "Composition",
+        "path": [
+          "Explore the artwork lenses",
+          "Composition"
+        ],
+        "region": [
+          285,
+          486,
+          88,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:650",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:800",
+        "label": "Ask about the painting",
+        "path": [
+          "Ask about the painting"
+        ],
+        "region": [
+          24,
+          763,
+          345,
+          54
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:652",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:798",
+        "label": "Source / CMA conservation · Schafer & Bernstein, fig. 15",
+        "path": [
+          "Pillar · expert reading sleeve",
+          "Expert reading · X-ray",
+          "Source / CMA conservation · Schafer & Bernstein, fig. 15"
+        ],
+        "region": [
+          39,
+          695,
+          315,
+          32
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n60/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:650",
+    "name": "Explore · Composition",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:808",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:811",
+        "label": "Artwork",
+        "path": [
+          "Artwork"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "5:491",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:825",
+        "label": "Brushwork",
+        "path": [
+          "Explore the artwork lenses",
+          "Brushwork"
+        ],
+        "region": [
+          18,
+          486,
+          82,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:827",
+        "label": "Color & depth",
+        "path": [
+          "Explore the artwork lenses",
+          "Color & depth"
+        ],
+        "region": [
+          106,
+          486,
+          101,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:829",
+        "label": "X-ray",
+        "path": [
+          "Explore the artwork lenses",
+          "X-ray"
+        ],
+        "region": [
+          213,
+          486,
+          66,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:837",
+        "label": "Ask about the painting",
+        "path": [
+          "Ask about the painting"
+        ],
+        "region": [
+          24,
+          763,
+          345,
+          54
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:652",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:835",
+        "label": "Source / Simon Kelly · pp. 22, 41",
+        "path": [
+          "Pillar · expert reading sleeve",
+          "Expert reading · Composition",
+          "Source / Simon Kelly · pp. 22, 41"
+        ],
+        "region": [
+          39,
+          695,
+          315,
+          32
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n42/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:652",
+    "name": "Ask about the painting · Start",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:845",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:848",
+        "label": "Sources ↗",
+        "path": [
+          "Sources ↗"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:859",
+        "label": "How did Monet paint the lilies?",
+        "path": [
+          "How did Monet paint the lilies?"
+        ],
+        "region": [
+          24,
+          468,
+          345,
+          45
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:901",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:862",
+        "label": "What does the X-ray reveal?",
+        "path": [
+          "What does the X-ray reveal?"
+        ],
+        "region": [
+          24,
+          519,
+          345,
+          45
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:930",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:865",
+        "label": "Why does the water look deep?",
+        "path": [
+          "Why does the water look deep?"
+        ],
+        "region": [
+          24,
+          570,
+          345,
+          45
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:654",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:870",
+        "label": "Message composer · design preview",
+        "path": [
+          "Message composer · design preview"
+        ],
+        "region": [
+          24,
+          755,
+          345,
+          53
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:872",
+        "label": "Open the interactive guide",
+        "path": [
+          "Message composer · design preview",
+          "Open the interactive guide"
+        ],
+        "region": [
+          316,
+          760,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:901",
+    "name": "Ask about the painting · Brushwork answer",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:907",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:910",
+        "label": "Sources ↗",
+        "path": [
+          "Sources ↗"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:918",
+        "label": "Henry S. Francis · pp. 196, 198 ↗",
+        "path": [
+          "Guide response",
+          "Henry S. Francis · pp. 196, 198 ↗"
+        ],
+        "region": [
+          38,
+          456,
+          315,
+          41
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1960-10_47_8/page/196/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:921",
+        "label": "Explore brushwork",
+        "path": [
+          "Explore brushwork"
+        ],
+        "region": [
+          24,
+          584,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:644",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:923",
+        "label": "Browse research sources ↗",
+        "path": [
+          "Browse research sources ↗"
+        ],
+        "region": [
+          24,
+          635,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:926",
+        "label": "Message composer · design preview",
+        "path": [
+          "Message composer · design preview"
+        ],
+        "region": [
+          24,
+          755,
+          345,
+          53
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:928",
+        "label": "Open the interactive guide",
+        "path": [
+          "Message composer · design preview",
+          "Open the interactive guide"
+        ],
+        "region": [
+          316,
+          760,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:930",
+    "name": "Ask about the painting · X-ray answer",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:936",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:939",
+        "label": "Sources ↗",
+        "path": [
+          "Sources ↗"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:947",
+        "label": "Schafer & Bernstein · fig. 15 ↗",
+        "path": [
+          "Guide response",
+          "Schafer & Bernstein · fig. 15 ↗"
+        ],
+        "region": [
+          38,
+          456,
+          315,
+          41
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n60/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:950",
+        "label": "Compare the X-ray",
+        "path": [
+          "Compare the X-ray"
+        ],
+        "region": [
+          24,
+          584,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:648",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:952",
+        "label": "Browse research sources ↗",
+        "path": [
+          "Browse research sources ↗"
+        ],
+        "region": [
+          24,
+          635,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:955",
+        "label": "Message composer · design preview",
+        "path": [
+          "Message composer · design preview"
+        ],
+        "region": [
+          24,
+          755,
+          345,
+          53
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:957",
+        "label": "Open the interactive guide",
+        "path": [
+          "Message composer · design preview",
+          "Open the interactive guide"
+        ],
+        "region": [
+          316,
+          760,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:654",
+    "name": "Ask about the painting · Example answer",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:878",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:881",
+        "label": "Sources ↗",
+        "path": [
+          "Sources ↗"
+        ],
+        "region": [
+          306,
+          58,
+          68,
+          44
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:889",
+        "label": "Henry S. Francis · p. 196",
+        "path": [
+          "Guide response",
+          "Henry S. Francis · p. 196"
+        ],
+        "region": [
+          38,
+          456,
+          151,
+          41
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1960-10_47_8/page/196/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "177:656",
+        "label": "Simon Kelly · p. 41",
+        "path": [
+          "Guide response",
+          "Simon Kelly · p. 41"
+        ],
+        "region": [
+          199,
+          456,
+          151,
+          41
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n42/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:892",
+        "label": "Explore color & depth",
+        "path": [
+          "Explore color & depth"
+        ],
+        "region": [
+          24,
+          584,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:646",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:894",
+        "label": "Browse research sources ↗",
+        "path": [
+          "Browse research sources ↗"
+        ],
+        "region": [
+          24,
+          635,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:656",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:897",
+        "label": "Message composer · design preview",
+        "path": [
+          "Message composer · design preview"
+        ],
+        "region": [
+          24,
+          755,
+          345,
+          53
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:899",
+        "label": "Open the interactive guide",
+        "path": [
+          "Message composer · design preview",
+          "Open the interactive guide"
+        ],
+        "region": [
+          316,
+          760,
+          43,
+          43
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.figma.com/design/w4woWw8sT2SQZU9wNToYKv?node-id=182-657&autoplay-code-preview=182-657",
+            "openInNewTab": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "176:656",
+    "name": "Water Lilies · Source notes",
+    "width": 393,
+    "height": 852,
+    "hotspots": [
+      {
+        "id": "176:963",
+        "label": "Back",
+        "path": [
+          "Back"
+        ],
+        "region": [
+          19,
+          59,
+          42,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "176:968",
+        "label": "Source / Henry S. Francis",
+        "path": [
+          "Source / Henry S. Francis"
+        ],
+        "region": [
+          24,
+          261,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1960-10_47_8/page/196/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:972",
+        "label": "Source / Simon Kelly",
+        "path": [
+          "Source / Simon Kelly"
+        ],
+        "region": [
+          24,
+          339,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n42/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:976",
+        "label": "Source / Dean Yoder & Marcia Steele",
+        "path": [
+          "Source / Dean Yoder & Marcia Steele"
+        ],
+        "region": [
+          24,
+          417,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.clevelandart.org/articles/agapanthus-exposed",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:980",
+        "label": "Source / Mary Schafer & Johanna Bernstein",
+        "path": [
+          "Source / Mary Schafer & Johanna Bernstein"
+        ],
+        "region": [
+          24,
+          495,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://archive.org/details/9780891780953/page/n60/mode/1up",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:984",
+        "label": "Source / Roger Diederen",
+        "path": [
+          "Source / Roger Diederen"
+        ],
+        "region": [
+          24,
+          573,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://clio.columbia.edu/catalog/2349908",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:988",
+        "label": "Source / Cleveland Museum of Art",
+        "path": [
+          "Source / Cleveland Museum of Art"
+        ],
+        "region": [
+          24,
+          651,
+          345,
+          66
+        ],
+        "actions": [
+          {
+            "type": "OPEN_URL",
+            "url": "https://www.clevelandart.org/art/1960.81",
+            "openInNewTab": true
+          }
+        ]
+      },
+      {
+        "id": "176:992",
+        "label": "Return to the painting",
+        "path": [
+          "Return to the painting"
+        ],
+        "region": [
+          24,
+          758,
+          345,
+          42
+        ],
+        "actions": [
+          {
+            "type": "NAVIGATE_TO",
+            "destinationId": "176:642",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_IN_AND_OUT"
+              },
+              "duration": 0.25
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
