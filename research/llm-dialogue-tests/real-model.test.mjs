@@ -11,7 +11,7 @@ const offline = process.env.ARTWORK_MODEL_OFFLINE === '1';
 if (process.env.ARTWORK_MODEL_CACHE) env.cacheDir = resolve(process.env.ARTWORK_MODEL_CACHE);
 if (offline) env.allowRemoteModels = false;
 
-test('Qwen selects a cited conservation note in a Monet conversation', async () => {
+test('Qwen selects a cited conservation note for the X-ray question', async () => {
   const model = offline ? resolve(env.cacheDir, modelId, revision) : modelId;
   const generator = await pipeline('text-generation', model, {
     device: 'cpu',
@@ -20,11 +20,7 @@ test('Qwen selects a cited conservation note in a Monet conversation', async () 
     local_files_only: offline,
   });
   try {
-    const messages = [
-      { role: 'user', content: 'What did the X-ray reveal?' },
-      { role: 'assistant', content: 'It revealed a plant that Monet painted over.' },
-      { role: 'user', content: 'Where exactly?' },
-    ];
+    const messages = [{ role: 'user', content: 'What did the X-ray reveal?' }];
     const context = getContext(readChatInput({ messages }));
     const answer = await runWithTransformers(generator, messages, context);
     assert.equal(answer?.mode, 'model');

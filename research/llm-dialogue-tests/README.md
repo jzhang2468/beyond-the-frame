@@ -18,13 +18,13 @@ The automated suite covers follow-up context, changing topics, citation selectio
 1. Ask “What did the X-ray reveal?” and then “Where exactly?” The guide should identify the overpainted agapanthus in the lower-left area and cite its conservation sources.
 2. Ask “Why is there no horizon?” The guide should move to the composition topic.
 3. Ask “这幅画的颜色是怎样的？” The guide should reply in Chinese and cite the relevant color notes.
-4. Choose **Load on-device AI** and repeat a question after the model is ready. A model-backed answer uses the **AI guide** label. A response supplied by curated notes uses the **From the source notes** label. The first model load may download several hundred megabytes, depending on browser support.
+4. Choose **Load on-device AI** and ask “What did the X-ray reveal?” after the model is ready. A model-backed answer uses the **AI guide** label. The guide uses curated notes for questions the model declines and labels those responses **From the source notes**. The first model load may download several hundred megabytes, depending on browser support.
 
 The preview server also supports an optional OpenAI-compatible service configured through `ARTWORK_CHAT_MODEL`, `ARTWORK_CHAT_ENDPOINT`, and, for a remote service, `ARTWORK_CHAT_API_KEY`. Keep credentials in the local environment.
 
 ## Optional real-model test
 
-Run these commands from `research/llm-dialogue-tests/` to try the same Qwen model revision used by the guide. The first run fetches its model weights; set `ARTWORK_MODEL_CACHE` to reuse a cache and `ARTWORK_MODEL_OFFLINE=1` to require cached files.
+Run these commands from `research/llm-dialogue-tests/` to check that the same Qwen model revision used by the guide selects a cited note for the X-ray question. The first run fetches its model weights. Set `ARTWORK_MODEL_CACHE` to reuse a cache and `ARTWORK_MODEL_OFFLINE=1` to require cached files.
 
 ```sh
 npm install --no-save --no-package-lock @huggingface/transformers@4.3.2
